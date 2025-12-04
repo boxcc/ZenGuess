@@ -1,0 +1,7 @@
+{
+  "name": "ZenGuess",
+  "description": "A minimalist, voice-enabled number guessing game where you narrow down the range to find the hidden integer.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
